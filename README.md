@@ -4,7 +4,7 @@
 
 It runs on your machine over stdio and signs in to the site as an Umbraco **API user**, using that user's client credentials. It calls only UmbSocial's own management API.
 
-**Release candidate.** The package is a prerelease, published under npm's `beta-18` dist-tag. See [CHANGELOG.md](CHANGELOG.md).
+Stable releases are published under npm's `umbraco-18` dist-tag, prereleases under `beta-18`. See [CHANGELOG.md](CHANGELOG.md).
 
 ## How it differs from the docs MCP
 
@@ -31,7 +31,7 @@ For Claude Code, in `.mcp.json`:
   "mcpServers": {
     "umbsocial": {
       "command": "npx",
-      "args": ["-y", "@umbhost/umbsocial-mcp@beta-18"],
+      "args": ["-y", "@umbhost/umbsocial-mcp@umbraco-18"],
       "env": {
         "UMBRACO_BASE_URL": "https://www.example.com",
         "UMBRACO_CLIENT_ID": "umbraco-back-office-social-assistant",
